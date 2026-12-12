@@ -49,6 +49,7 @@ index.html          Home: banner, marquee, what's on, tracks, passes, programme 
 about-gcet.html     Host college: overview, photo carousel, counters, achievements
 committee.html      Organising committee
 contact.html        Contact details
+student-challenge.html  Student Competition on XR & Assistive Technologies (copied from symposium.hcipai.org)
 css/style.css       All styles; colours & fonts are variables at the top
 js/data.js          Editable content
 js/layout.js        Shared header/nav, footer, kolam + sparkle ornaments
@@ -60,7 +61,6 @@ assets/             Logos, skyline, paisley tile (from Canva page 15), draft ban
 
 ## Pending from organisers / design team
 
-- [ ] Student Design Competition details (section `#competition` in `index.html`)
 - [ ] Workshop form: confirm the public link (site uses `/viewform`; the link shared was the `/edit` one)
 - [ ] Workshop I / II topics for students (the "Pick your track" section still shows UI/UX and VR tracks)
 - [ ] Which keynote (I or II) Rabindra Sah gives; the other keynote and Expert Talks I–IV speakers
