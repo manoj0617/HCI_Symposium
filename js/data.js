@@ -107,14 +107,9 @@ const SITE = {
         { time: "11:30–12:00", title: "Expert Talk I", kind: "talk" },
         { time: "12:00–12:30", title: "Expert Talk II", kind: "talk" },
         { time: "12:30–14:00", title: "Lunch", kind: "pause" },
+        // Both afternoon slots (14:00–15:15 and 15:30–16:45) shown as one stop.
         {
-          time: "14:00–15:15",
-          kind: "split",
-          a: [{ title: "Integrating HCI/HMI Design with Engineering Curricula", tag: "Participatory workshop", link: "#workshop" }],
-          b: [{ title: "Workshop I", tag: "Students" }, { title: "Workshop II", tag: "Students" }],
-        },
-        {
-          time: "15:30–16:45",
+          time: "14:00–16:45",
           kind: "split",
           a: [{ title: "Integrating HCI/HMI Design with Engineering Curricula", tag: "Participatory workshop", link: "#workshop" }],
           b: [{ title: "Workshop I", tag: "Students" }, { title: "Workshop II", tag: "Students" }],
@@ -134,17 +129,15 @@ const SITE = {
         { time: "11:30–12:00", title: "Interactive Session", kind: "common" },
         { time: "12:00–13:00", title: "Panel Discussion", kind: "common" },
         { time: "13:00–14:00", title: "Lunch", kind: "pause" },
+        // Workshops III and IV run one after the other; the competition finale runs alongside both.
         {
-          time: "14:00–15:15",
+          time: "14:00–16:45",
           kind: "split",
-          a: [{ title: "Workshop III", tag: "Educators & experts" }],
-          b: [{ title: "Student Design Competition Jury", tag: "Competition", link: "#competition" }],
-        },
-        {
-          time: "15:30–16:45",
-          kind: "split",
-          a: [{ title: "Workshop IV", tag: "Educators & experts" }],
-          b: [{ title: "Student Design Competition Jury", tag: "Competition", link: "#competition" }],
+          a: [
+            { title: "Workshop III", tag: "Educators & experts · 14:00–15:15" },
+            { title: "Workshop IV", tag: "Educators & experts · 15:30–16:45" },
+          ],
+          b: [{ title: "Student Competition Finale", tag: "Competition", link: "student-challenge.html" }],
         },
         { time: "16:45–17:30", title: "Closing", kind: "common" },
       ],
